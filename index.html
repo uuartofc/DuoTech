@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCare - Assistência Técnica</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="Assets/CSS/style.css">
+</head>
+<body>
+    <!-- Background Orbital -->
+    <div class="orbital-bg">
+        <div class="orbital-ring ring-1"></div>
+        <div class="orbital-ring ring-2"></div>
+        <div class="orbital-ring ring-3"></div>
+        <div class="particles"></div>
+    </div>
+
+    <!-- Navegação -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-microchip"></i>
+                <span>DuoTech</span>
+            </div>
+            <div class="nav-links">
+                <a href="#servicos">Serviços</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contato" class="btn-primary">Agendar Agora</a>
+            </div>
+            <div class="menu-mobile">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Seu PC está <span class="gradient-text">lento</span> ou <span class="gradient-text">esquentando</span> muito?
+            </h1>
+            <p class="hero-subtitle">
+                Dê vida nova ao seu computador com quem entende. Especialistas em limpeza profunda, formatação e upgrade de performance.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">Clientes Atendidos</div>
+                    <div class="stat-label">SEJA NOSSO PRIMEIRO CLIENTE!</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24 hrs</div>
+                    <div class="stat-label">Atendimento</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">30</div>
+                    <div class="stat-label">Dias de Garantia</div>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="#contato" class="btn-primary">Trazer meu PC hoje</a>
+                <a href="https://wa.me/seunumeroaqui" class="btn-primary btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Orçamento Grátis
+                </a>
+                <h4>Atendemos Poços de Caldas & Campestre</h4>
+            </div>
+        </div>
+        
+        <!-- Carrossel de Imagens -->
+        <div class="carousel-container">
+            <div class="carousel" id="carousel">
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=800" 
+                         alt="Técnico consertando computador"
+                         onerror="this.src='https://via.placeholder.com/800x600?text=TechCare'">
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=800" 
+                         alt="Laboratório de manutenção"
+                         onerror="this.src='https://via.placeholder.com/800x600?text=TechCare'">
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&q=80&w=800" 
+                         alt="Peças de computador"
+                         onerror="this.src='https://via.placeholder.com/800x600?text=TechCare'">
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&q=80&w=800" 
+                         alt="Placa mãe"
+                         onerror="this.src='https://via.placeholder.com/800x600?text=TechCare'">
+                </div>
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800" 
+                         alt="Setup gamer"
+                         onerror="this.src='https://via.placeholder.com/800x600?text=TechCare'">
+                </div>
+            </div>
+            
+            <!-- Controles do Carrossel -->
+            <button class="carousel-btn prev" onclick="mudarSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-btn next" onclick="mudarSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <!-- Indicadores -->
+            <div class="carousel-dots" id="carouselDots">
+                <span class="dot active" onclick="irParaSlide(0)"></span>
+                <span class="dot" onclick="irParaSlide(1)"></span>
+                <span class="dot" onclick="irParaSlide(2)"></span>
+                <span class="dot" onclick="irParaSlide(3)"></span>
+                <span class="dot" onclick="irParaSlide(4)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos">
+        <h2 class="section-title">Serviços <span class="gradient-text">Essenciais</span></h2>
+        <p class="section-subtitle">Oferecemos soluções completas para resolver qualquer problema que esteja travando sua produtividade.</p>
+        
+        <div class="services-grid">
+            <!-- Limpeza -->
+            <div class="glass-card service-card">
+                <div class="service-icon">
+                    <i class="fas fa-broom"></i>
+                </div>
+                <h3 class="service-title">Limpeza Preventiva</h3>
+                <p class="service-description">Evite superaquecimento e queima de peças. Removemos toda a poeira e trocamos a pasta térmica.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Troca de Pasta Térmica</li>
+                    <li><i class="fas fa-check"></i> Limpeza Completa</li>
+                </ul>
+            </div>
+
+            <!-- Formatação -->
+            <div class="glass-card service-card">
+                <div class="service-icon">
+                    <i class="fas fa-compact-disc"></i>
+                </div>
+                <h3 class="service-title">Formatação Profissional</h3>
+                <p class="service-description">Seu sistema como novo. Instalação limpa do SO com backup seguro dos seus arquivos. Ou remoção total.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Backup de Documentos</li>
+                    <li><i class="fas fa-check"></i> Instalação de Drivers</li>
+                    <li><i class="fas fa-check"></i> SO ativo</li>
+                </ul>
+            </div>
+
+            <!-- Upgrades -->
+            <div class="glass-card service-card">
+                <div class="service-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h3 class="service-title">Upgrades de Qualidade</h3>
+                <p class="service-description">Seu computador até 10x mais rápido. Instalamos peças de marca, vinda de lojas confiáveis como <span style="color: #FF6B00;">Pichau</span>, <span style="color: #00A859;">KaBuM</span> e <span style="color: #DC143C;">TerabyteShop</span>.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Clonagem de Disco</li>
+                    <li><i class="fas fa-check"></i> Consultoria de Peças</li>
+                    <li><i class="fas fa-check"></i> Ganho de Performance</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais">
+        <h2 class="section-title">Por que escolher a <span class="gradient-text">DuoTech</span>?</h2>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-number">1</div>
+                <div class="timeline-content glass-card">
+                    <h3>Diagnóstico Transparente</h3>
+                    <p>Explicamos exatamente o que seu PC precisa, sem termos técnicos complicados e de forma realista.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-number">2</div>
+                <div class="timeline-content glass-card">
+                    <h3>Rapidez no serviço</h3>
+                    <p>Sabemos que você não pode ficar parado. Então priorizamos trabalhar de forma rápida e eficiente.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-number">3</div>
+                <div class="timeline-content glass-card">
+                    <h3>Garantia Total</h3>
+                    <p>Todos os serviços acompanham garantia de 30 dias para sua tranquilidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <h2 class="section-title">Dúvidas <span class="gradient-text">Frequentes</span></h2>
+        
+        <div class="faq-grid">
+            <div class="faq-item glass-card">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Vou perder meus arquivos na formatação?</span>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    Não! a menos que você opte por escolher apagar tudo, mas por precaução fazemos BackUp de todos os arquivos.
+                </div>
+            </div>
+
+            <div class="faq-item glass-card">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Com que frequência devo limpar meu PC?</span>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    Recomendamos uma limpeza interna e troca de pasta térmica a cada 6 ou 12 meses, dependendo do uso.
+                </div>
+            </div>
+
+            <div class="faq-item glass-card">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Vocês buscam em casa?</span>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    Sim! Consulte nossa taxa de busca e entrega para a sua região através do WhatsApp.
+                </div>
+            </div>
+
+            <div class="faq-item glass-card">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Qual o prazo para formatação?</span>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    A formatação completa leva em média 3 horas, podendo variar conforme a necessidade de backup e instalações adicionais.
+                </div>
+            </div>
+
+            <div class="faq-item glass-card">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Vocês já tem peças para a substituição?</span>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    Não, temos peças para testes, mas realizamos somente encomenda das peças e prestamos a troca dos componentes. Sejam para Upgrades ou Manutenção.
+                </div>
+            </div>
+
+            <div class="faq-item glass-card">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Vocês utilizam peças usadas?</span>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    Dependemos totalmente da opinião do cliente e de seu orçamento, mas sempre que possivel optamos por peças novas.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+        <h2 class="section-title">Entre em <span class="gradient-text">Contato</span></h2>
+        
+        <div class="contact-container">
+            <div class="glass-card contact-info">
+                <h3>Onde estamos</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h4>Endereço</h4>
+                        <p>Rua Exemplo, 123 - Centro</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div>
+                        <h4>Telefone</h4>
+                        <p>(00) 00000-0000</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div>
+                        <h4>Horário</h4>
+                        <p>Seg a Sex: 09h às 18h</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>contato@techcare.com.br</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card contact-form">
+                <h3>Envie uma mensagem</h3>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Seu email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Seu telefone">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Sua mensagem" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <div class="footer-logo">
+                    <i class="fas fa-microchip"></i>
+                    <span>TechCare</span>
+                </div>
+                <p>Assistência técnica especializada em computadores.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#diferenciais">Diferenciais</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Newsletter</h4>
+                <p>Receba dicas e promoções exclusivas.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Seu email">
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 TechCare Assistência Técnica. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="Assets/JS/script.js"></script>
+</body>
+</html>
